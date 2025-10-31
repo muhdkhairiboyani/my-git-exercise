@@ -117,6 +117,7 @@ node_modules/
 
 # ignore all files that have the extension .log
 *.log 
+
 ```
 
 > You should **stage and commit** the `.gitignore` file itself so the rules are shared with the team.
