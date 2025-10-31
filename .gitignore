@@ -7,5 +7,4 @@ node_modules/
 .env 
 
 # ignore all files that have the extension .log
-*.log 
-git 
+*.log
